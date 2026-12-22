@@ -1,0 +1,11 @@
+{
+  "name": "tornado_1min",
+  "private": true,
+  "scripts": {
+    "build": "esbuild game.js --bundle --minify --outfile=bundle.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.1",
+    "three": "^0.180.0"
+  }
+}
